@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Фермерское хозяйство «Лужок»</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Подключение шрифтов Google Fonts для красоты -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Шапка с навигацией -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-text">Ферма «Лужок»</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#products">Продукты</a></li>
+                    <li><a href="#advantages">Преимущества</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Главный экран (Hero) -->
+    <section class="hero">
+        <div class="container hero-container">
+            <h1 class="hero-title">Свежие продукты прямо с фермы</h1>
+            <p class="hero-subtitle">Натуральное молоко, домашние яйца, сезонные овощи и многое другое. Без посредников и химии.</p>
+            <a href="#contact" class="btn hero-btn">Сделать заказ</a>
+        </div>
+    </section>
+
+    <!-- Секция "О фермере / О нас" -->
+    <section id="about" class="about">
+        <div class="container about-container">
+            <div class="about-img">
+                <!-- Настоящий фермер в работе (ИСПРАВЛЕНО) -->
+                <img src="https://mycalling.ru/wp-content/uploads/2017/09/fermer.jpg" alt="Фермер Иван Петрович с урожаем">
+            </div>
+            <div class="about-text">
+                <h2 class="section-title">Хозяин фермы — Иван Петрович</h2>
+                <p>Здравствуйте! Я фермер с 15-летним стажем. Всю жизнь живу на земле и знаю, как вырастить настоящий, вкусный и полезный продукт. Моя философия — минимум обработки, максимум заботы о природе и животных.</p>
+                <p>Наша ферма находится в экологически чистом районе вдали от трасс и заводов. Мы используем только ручной труд и традиционные методы, чтобы сохранить все витамины и пользу.</p>
+                <p><strong>Приезжайте в гости, смотрите, как мы живем, и пробуйте нашу продукцию!</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Продукция" -->
+    <section id="products" class="products">
+        <div class="container">
+            <h2 class="section-title">Наша продукция</h2>
+            <div class="products-grid">
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1563636619-e9143da7973b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200&q=80" alt="Молоко">
+                    <h3>Молоко</h3>
+                    <p>Парное, отборное. Жирность 3.5-4%</p>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.unsplash.com/photo-1587486913049-53fc88980cfc?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200&q=80" alt="Яйца">
+                    <h3>Яйца</h3>
+                    <p>Домашние куриные яйца, желток яркий</p>
+                </div>
+                <div class="product-card">
+                    <!-- ИСПРАВЛЕНО: настоящие сезонные овощи (ассорти) -->
+                    <img src="https://images.unsplash.com/photo-1566385101042-1a0aa0c1268c?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&h=200&q=80" alt="Сезонные овощи">
+                    <h3>Сезонные овощи</h3>
+                    <p>Томаты, огурцы, зелень, картофель</p>
+                </div>
+                <div class="product-card">
+                    <!-- ИСПРАВЛЕНО: красивый мёд в сотах и банке -->
+                    <img src="data:image/jpeg;base64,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" alt="Мёд в сотах">
+                    <h3>Мёд</h3>
+                    <p>Разнотравье, гречишный, липовый</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Преимущества" -->
+    <section id="advantages" class="advantages">
+        <div class="container">
+            <h2 class="section-title">Почему выбирают нас</h2>
+            <div class="advantages-grid">
+                <div class="advantage-item">
+                    <div class="advantage-icon">🌱</div>
+                    <h3>Натуральность</h3>
+                    <p>Никаких ГМО, пестицидов и стимуляторов роста</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">🐄</div>
+                    <h3>Свободный выгул</h3>
+                    <p>Животные пасутся на лугах, а не стоят в стойлах</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">🚚</div>
+                    <h3>Доставка</h3>
+                    <p>Привозим заказы 2 раза в неделю по городу</p>
+                </div>
+                <div class="advantage-item">
+                    <div class="advantage-icon">💚</div>
+                    <h3>Любовь к делу</h3>
+                    <p>Мы делаем то, что любим, и это чувствуется</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Секция "Контакты" -->
+    <section id="contact" class="contact">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 class="section-title">Свяжитесь с нами</h2>
+                <p>Телефон: <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+                <p>Email: <a href="mailto:luzhok.farm@mail.ru">luzhok.farm@mail.ru</a></p>
+                <p>Адрес: Московская обл., дер. Луговое, ул. Полевая, д. 1</p>
+                <p>Режим работы: ежедневно с 9:00 до 20:00</p>
+                <div class="social-links">
+                    <a href="#" class="social-link">📱 WhatsApp</a>
+                    <a href="#" class="social-link">📷 Instagram</a>
+                    <a href="#" class="social-link">📘 VK</a>
+                </div>
+            </div>
+            <div class="contact-map">
+                <!-- Карта-заглушка (Москва), замените на свои координаты -->
+                <div class="map-placeholder">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.373292085312!2d37.618423!3d55.755826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46b54a5a738fa419%3A0x7c347d50b672a167!2z0JzQvtGB0LrQstCw!5e0!3m2!1sru!2sru!4v1620000000000!5m2!1sru!2sru" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2025 Фермерское хозяйство «Лужок». Все права защищены.</p>
+            <p>Сайт-визитка фермера.</p>
+        </div>
+    </footer>
+</body>
+</html>
